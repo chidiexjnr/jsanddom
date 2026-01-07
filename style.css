@@ -1,0 +1,113 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    margin: 20px;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+h2 {
+    text-align: right;
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Cart Container */
+#cart {
+    max-width: 700px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Individual Cart Item */
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+/* Item Name */
+.item-name {
+    flex: 2;
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Item Price */
+.item-price {
+    flex: 1;
+    text-align: center;
+    font-size: 16px;
+    color: #666;
+}
+
+/* Quantity Controls */
+.quantity {
+    width: 25px;
+    text-align: center;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+.btn {
+    padding: 5px 10px;
+    cursor: pointer;
+    border: 1px solid #aaa;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background-color: #ddd;
+}
+
+/* Heart Icon */
+.heart {
+    cursor: pointer;
+    font-size: 18px;
+    color: #aaa;
+    transition: color 0.3s;
+}
+
+.heart.liked {
+    color: red;
+}
+
+/* Delete Button */
+.delete {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+}
+
+.delete:hover {
+    background-color: #e60000;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .item-name, .item-price {
+        text-align: left;
+        margin-bottom: 5px;
+    }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Basic styles for demo purposes */
+    .cart-item { display: flex; align-items: center; margin-bottom: 10px; }
+    .cart-item div { margin: 0 10px; }
+    .heart { cursor: pointer; color: grey; }
+    .liked { color: red; }
+    .btn { cursor: pointer; padding: 5px 10px; }
+  </style>
+</head>
+<body>
+
+<h1>My Shopping Cart</h1>
+
+<div id="cart">
+  <div class="cart-item">
+    <span class="item-name">Apple</span>
+    <span class="item-price" data-price="2">2</span> $
+    <button class="btn minus">-</button>
+    <span class="quantity">1</span>
+    <button class="btn plus">+</button>
+    <span class="heart">&#10084;</span>
+    <button class="btn delete">Delete</button>
+  </div>
+
+  <div class="cart-item">
+    <span class="item-name">Banana</span>
+    <span class="item-price" data-price="1.5">1.5</span> $
+    <button class="btn minus">-</button>
+    <span class="quantity">1</span>
+    <button class="btn plus">+</button>
+    <span class="heart">&#10084;</span>
+    <button class="btn delete">Delete</button>
+  </div>
+</div>
+
+<h2>Total: $<span id="total">0</span></h2>
+
+<script src="cart.js"></script>
+</body>
+</html>
